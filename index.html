@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   
   <title>Frontend Mentor | Four card feature section</title>
@@ -11,29 +15,55 @@
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+  <main>
+    <section class="four-card-section">
+      <div class="title-wrapper">
+        <div>
+          <p class="text-preset-2">Reliable, efficient delivery</p>
+          <p class="text-preset-1">Powered by Technology</p>
+        </div>
+        <p class="text-preset-4 synopsis">Our Artificial Intelligence powered tools use millions of project data points to ensure that your project is successful</p>
+      </div>
+      <div class="card-wrapper">
+        <div class="card">
+          <div class="ribbon cyan-bg"></div>
+          <div class="card-title">
+            <p class="text-preset-3 grey-500-text">Supervisor</p>
+            <p class="text-preset-5 grey-400-text">Monitors activity to identify project roadblocks</p>
+          </div>
+          <img src="./images/icon-supervisor.svg" alt="search icon for the supervisor card" class="icon-img">
+        </div>
+        <div class="card">
+          <div class="ribbon red-bg"></div>
+          <div class="card-title">
+            <p class="text-preset-3 grey-500-text">Team Builder</p>
+            <p class="text-preset-5 grey-400-text">Scans our talent network to create the optimal team for your project</p>
+          </div>
+          <img src="./images/icon-team-builder.svg" alt="homepage icon for the team builder card" class="icon-img">
+        </div>
+        <div class="card">
+          <div class="ribbon orange-bg"></div>
+          <div class="card-title">
+            <p class="text-preset-3 grey-500-text">Karma</p>
+            <p class="text-preset-5 grey-400-text">Regularly evaluates our talent to ensure quality</p>
+          </div>
+          <img src="./images/icon-karma.svg" alt="idea icon for the karma card" class="icon-img">
+        </div>
+        <div class="card">
+          <div class="ribbon blue-bg"></div>
+          <div class="card-title">
+            <p class="text-preset-3 grey-500-text">Calculator</p>
+            <p class="text-preset-5 grey-400-text">Uses data from past projects to provide better delivery estimates</p>
+          </div>
+          <img src="./images/icon-calculator.svg" alt="software icon for the calculator card" class="icon-img">
+        </div>
+      </div>
+    </section>
+  </main>
   
-  Reliable, efficient delivery
-  Powered by Technology
-
-  Our Artificial Intelligence powered tools use millions of project data points 
-  to ensure that your project is successful
-
-  Supervisor
-  Monitors activity to identify project roadblocks
-
-  Team Builder
-  Scans our talent network to create the optimal team for your project
-
-  Karma
-  Regularly evaluates our talent to ensure quality
-
-  Calculator
-  Uses data from past projects to provide better delivery estimates
-
-  
-      <footer class="attribution">
-      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-      Coded by <a href="#">Your Name Here</a>.
-    </footer>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">mh2000hm</a>.
+  </footer>
 </body>
 </html>

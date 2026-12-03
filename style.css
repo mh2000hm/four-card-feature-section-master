@@ -1,4 +1,161 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
 
+:root {
+  --background-primary: hsl(0, 0%, 98%);
+
+  /* Primary */
+  --red: hsl(0, 78%, 62%);
+  --cyan: hsl(180, 62%, 55%);
+  --orange: hsl(34, 97%, 64%);
+  --blue: hsl(212, 86%, 64%);
+
+  /* Neutral */
+  --grey-500: hsl(234, 12%, 34%);
+  --grey-400: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+}
+
+.cyan-bg {
+  background-color: var(--cyan);
+}
+
+.red-bg {
+  background-color: var(--red);
+}
+
+.orange-bg {
+  background-color: var(--orange);
+}
+
+.blue-bg {
+  background-color: var(--blue);
+}
+
+.grey-500-text {
+  color: var(--grey-500);
+}
+
+.grey-400-text {
+  color: var(--grey-400);
+}
+
+.text-preset-1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.25px;
+  line-height: 140%;
+}
+
+.text-preset-2 {
+  font-size: 1.5rem;
+  font-weight: 200;
+  letter-spacing: 0.25px;
+  line-height: 140%;
+}
+
+.text-preset-3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 135%;
+}
+
+.text-preset-4 {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+  line-height: 140%;
+}
+
+.text-preset-5 {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+  line-height: 160%;
+}
+
+/* tablet/desktop text presets */
+@media screen and (min-width: 48rem) {
+  .text-preset-1 {
+    font-size: 2.25rem;
+  }
+
+  .text-preset-2 {
+    font-size: 2.25rem;
+  }
+}
+
+body {
+  background-color: var(--background-primary);
+  font-family: "Poppins", Arial, sans-serif;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 100vh;
+}
+
+main {
+  margin-top: 3.5rem;
+  margin-inline: 1.875rem;
+}
+
+.four-card-section {
+  display: grid;
+  row-gap: 3.75rem;
+}
+
+.title-wrapper {
+  display: grid;
+  place-items: center;
+  row-gap: 1rem;
+}
+
+.synopsis {
+  text-align: center;
+}
+
+.card-wrapper {
+  display: grid;
+  justify-items: center;
+  row-gap: 2rem;
+}
+
+.card {
+  background-color: var(--white);
+  display: grid;
+  row-gap: 2rem;
+  max-width: 21.875rem;
+  min-height: 15.625rem;
+  padding: 2rem;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+}
+
+.card-title {
+  display: grid;
+  row-gap: 0.375rem;
+}
+
+.icon-img {
+  justify-self: end;
+  object-fit: cover;
+  object-position: center;
+  width: 64px;
+  height: 64px;
+}
 
 .attribution { font-size: 0.6875rem; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
