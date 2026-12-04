@@ -105,16 +105,18 @@ main {
 
 .four-card-section {
   display: grid;
+  justify-items: center;
   row-gap: 3.75rem;
 }
 
 .title-wrapper {
+  max-width: 33.75rem;
   display: grid;
   place-items: center;
   row-gap: 1rem;
 }
 
-.synopsis {
+.center-text {
   text-align: center;
 }
 
@@ -124,12 +126,39 @@ main {
   row-gap: 2rem;
 }
 
+@media screen and (min-width: 90rem) {
+  .card-wrapper {
+    grid-template-columns: repeat(3, auto);
+    align-items: center;
+    column-gap: 2rem;
+  }
+}
+
+.mid-card-wrapper {
+  display: grid;
+  justify-items: center;
+  row-gap: 2rem;
+}
+
+@media screen and (min-width: 48rem) {
+  .mid-card-wrapper {
+    grid-template-columns: repeat(2, auto);
+    column-gap: 2rem;
+  }
+}
+
+@media screen and (min-width: 90rem) {
+  .mid-card-wrapper {
+    grid-template-columns: auto;
+  }
+}
+
 .card {
   background-color: var(--white);
   display: grid;
   row-gap: 2rem;
   max-width: 21.875rem;
-  min-height: 15.625rem;
+  max-height: 15.625rem;
   padding: 2rem;
   border-radius: 8px;
   position: relative;
