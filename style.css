@@ -158,7 +158,7 @@ main {
   display: grid;
   row-gap: 2rem;
   max-width: 21.875rem;
-  max-height: 15.625rem;
+  min-height: 15.625rem;
   padding: 2rem;
   border-radius: 8px;
   position: relative;
